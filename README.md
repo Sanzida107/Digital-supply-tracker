@@ -25,7 +25,7 @@ It focuses on managing and tracking supply efficiently with a modern interface.
 ---
 
 ## 👨‍💻 Author
-- Md. Abul Hasnat Himel (me)
-- Sanzida Islm Nupur
+- Md. Abul Hasnat Himel
+- Sanzida Islm Nupur (Me)
 - Mithila Yeasmin 
 - Md.Hasibul Hasan Rafi 
